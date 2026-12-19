@@ -1,6 +1,6 @@
 # Edge deletion in vertex-critical graphs of prescribed order and degree
 
-**[Read the paper on Zenodo](https://zenodo.org/records/25395596)** &nbsp; [![DOI: 10.5281/zenodo.25395596](https://zenodo.org/badge/DOI/10.5281/zenodo.25395596.svg)](https://doi.org/10.5281/zenodo.25395596)
+**[Paper (PDF)](https://zenodo.org/records/25395596/files/CriticalSets.pdf)** · **[Zenodo](https://zenodo.org/records/25395596)** · **[Formal proofs](#statements-and-proof-files)** &nbsp; [![DOI: 10.5281/zenodo.25395596](https://zenodo.org/badge/DOI/10.5281/zenodo.25395596.svg)](https://doi.org/10.5281/zenodo.25395596)
 
 Lean 4 formalization of Theorems 1.1 and 1.2 in [Yuhang Shi](https://orcid.org/0009-0006-3180-4767), *[Edge deletion in vertex-critical graphs of prescribed order and degree](https://doi.org/10.5281/zenodo.25395596)*.
 
