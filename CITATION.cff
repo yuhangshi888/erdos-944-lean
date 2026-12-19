@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this formalization and include the commit hash of the version you verified."
+type: software
+title: "Edge deletion in vertex-critical graphs of prescribed order and degree (Lean 4 formalization)"
+authors:
+  - family-names: Shi
+    given-names: Yuhang
+    orcid: "https://orcid.org/0009-0006-3180-4767"
+version: "1.0.0"
+repository-code: "https://github.com/yuhangshi888/erdos-944-lean"
+keywords:
+  - Lean 4
+  - Mathlib
+  - graph coloring
+  - vertex-critical graphs
+  - chromatic edge stability
